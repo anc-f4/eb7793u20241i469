@@ -1,4 +1,4 @@
-package com.coldchain.storage.platform.u20241i469.shared.application;
+package com.coldchain.storage.platform.u20241i469.shared.application.result;
 
 import org.jspecify.annotations.NullMarked;
 import org.jspecify.annotations.Nullable;
